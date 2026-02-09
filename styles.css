@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #000;
+    font-family: Georgia, serif;
+}
+
+#garden {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+}
+
+.message {
+    position: fixed;
+    bottom: 8%;
+    width: 100%;
+    text-align: center;
+    color: rgba(255,255,255,0.95);
+    font-size: 2rem;
+    z-index: 2;
+    text-shadow: 0 0 20px rgba(255,200,120,0.8);
+}
+
+
